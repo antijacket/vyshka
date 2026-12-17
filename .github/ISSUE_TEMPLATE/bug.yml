@@ -1,0 +1,45 @@
+name: Bug report / Ошибка
+description: Something doesn't work as it should. Что-то работает не так.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! You can write in English or Russian.
+        Спасибо, что сообщаете! Можно писать по-английски или по-русски.
+
+        Tip: **Settings → Install and updates → Report a bug** in Vyshka opens this form with the version and Windows already filled in.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Что случилось?
+      description: What did you expect, and what happened instead? Screenshots help (hide server names and anything private).
+      placeholder: The crosshair disappears when DayZ switches to fullscreen…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to repeat it / Как повторить
+      placeholder: |
+        1. Open Vyshka
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Vyshka version / Версия Vyshka
+      description: Shown at the bottom of Settings. Внизу страницы «Настройки».
+      placeholder: "1.0.2"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+      placeholder: Windows 11 Pro 24H2
+  - type: textarea
+    id: log
+    attributes:
+      label: Error text / Текст ошибки
+      description: If Vyshka showed an error, it is filled in here. Если Vyshka показала ошибку, она будет здесь.
+      render: text

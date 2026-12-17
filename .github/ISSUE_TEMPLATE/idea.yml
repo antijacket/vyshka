@@ -1,0 +1,16 @@
+name: Idea / Идея
+description: Suggest a feature or an improvement. Предложить функцию или улучшение.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you? / Что бы вам помогло?
+      description: Describe the situation in the game, not only the solution. Опишите ситуацию в игре, а не только решение.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Vyshka stays BattlEye-safe: it never reads game memory, loads nothing into the game and sends no input, so ideas that need that can't be added.
+        Vyshka не трогает игру: не читает её память, ничего в неё не внедряет и не нажимает клавиши за игрока, поэтому идеи, которым это нужно, добавить нельзя.
