@@ -17,7 +17,7 @@ Free for Windows 10 and 11.
 
 <a href="https://github.com/antijacket/vyshka/releases/latest/download/Vyshka.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-Vyshka.exe-F09A45?style=for-the-badge&logo=windows&logoColor=white" alt="Download Vyshka.exe" height="44"></a>
 
-[First run](#first-run) · [Features](#features) · [FAQ](#faq) · [Support the project](#support) · [Русский](README.ru.md)
+[First run](#first-run) · [Features](#features) · [FAQ](#faq) · [Guides](https://github.com/antijacket/vyshka/wiki) · [Support the project](#support) · [Русский](README.ru.md)
 
 <br>
 
@@ -199,7 +199,7 @@ Vyshka is free and will stay free. It is made by one person in their spare time.
 
 ## Feedback
 
-Found a bug or have an idea? In Vyshka press **Settings → Install and updates → Report a bug**, or [open an issue](https://github.com/antijacket/vyshka/issues/new/choose). English and Russian are both fine.
+Found a bug or have an idea? In Vyshka press **Settings → Install and updates → Report a bug**, or [open an issue](https://github.com/antijacket/vyshka/issues/new/choose). Questions and ideas are welcome in [Discussions](https://github.com/antijacket/vyshka/discussions), and step-by-step guides live in the [Wiki](https://github.com/antijacket/vyshka/wiki). English and Russian are both fine.
 
 ## Requirements and uninstalling
 

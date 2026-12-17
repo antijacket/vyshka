@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask a question / Задать вопрос
+    url: https://github.com/antijacket/vyshka/discussions/categories/q-a
+    about: How something works, or help with a setup. Как что-то работает или помощь с настройкой.
+  - name: Guides and troubleshooting / Инструкции и решение проблем
+    url: https://github.com/antijacket/vyshka/wiki
+    about: Hotkeys, fullscreen games, Discord status, backups and common problems. Горячие клавиши, полноэкранные игры, статус в Discord, резервные копии и частые проблемы.
   - name: Support Vyshka on Ko-fi / Поддержать на Ko-fi
     url: https://ko-fi.com/antijacket
     about: If Vyshka helps you, you can buy the author a coffee. Если Vyshka вам помогает, можно угостить автора кофе.

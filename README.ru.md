@@ -17,7 +17,7 @@
 
 <a href="https://github.com/antijacket/vyshka/releases/latest/download/Vyshka.exe"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-Vyshka.exe-F09A45?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать Vyshka.exe" height="44"></a>
 
-[Первый запуск](#first-run) · [Возможности](#features) · [Вопросы](#faq) · [Поддержать проект](#support) · [English](README.md)
+[Первый запуск](#first-run) · [Возможности](#features) · [Вопросы](#faq) · [Инструкции](https://github.com/antijacket/vyshka/wiki) · [Поддержать проект](#support) · [English](README.md)
 
 <br>
 
@@ -199,7 +199,7 @@ Vyshka бесплатна и такой останется. Её делает о
 
 ## Обратная связь
 
-Нашли ошибку или есть идея? В Vyshka нажмите **Настройки → Установка и обновления → Сообщить об ошибке** или [создайте заявку](https://github.com/antijacket/vyshka/issues/new/choose). Можно писать по-русски.
+Нашли ошибку или есть идея? В Vyshka нажмите **Настройки → Установка и обновления → Сообщить об ошибке** или [создайте заявку](https://github.com/antijacket/vyshka/issues/new/choose). Вопросы и идеи можно обсудить в [Discussions](https://github.com/antijacket/vyshka/discussions), а пошаговые инструкции есть в [Wiki](https://github.com/antijacket/vyshka/wiki). Можно писать по-русски.
 
 ## Что нужно и как удалить
 
