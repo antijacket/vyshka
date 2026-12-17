@@ -4,7 +4,7 @@
 
 <p align="center">A crosshair overlay and a companion app for DayZ. Free.</p>
 
-<p align="center"><a href="../../releases/latest/download/Vyshka.exe"><b>⬇ Download Vyshka.exe</b></a> &nbsp;·&nbsp; <a href="#first-run">First run</a> &nbsp;·&nbsp; <a href="../../releases">All releases</a></p>
+<p align="center"><a href="https://github.com/antijacket/vyshka/releases/latest/download/Vyshka.exe"><b>⬇ Download Vyshka.exe</b></a> &nbsp;·&nbsp; <a href="#first-run">First run</a> &nbsp;·&nbsp; <a href="https://github.com/antijacket/vyshka/releases">All releases</a></p>
 
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 

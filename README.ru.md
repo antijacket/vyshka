@@ -4,7 +4,7 @@
 
 <p align="center">Прицел поверх игр и помощник для DayZ. Бесплатно.</p>
 
-<p align="center"><a href="../../releases/latest/download/Vyshka.exe"><b>⬇ Скачать Vyshka.exe</b></a> &nbsp;·&nbsp; <a href="#first-run">Первый запуск</a> &nbsp;·&nbsp; <a href="../../releases">Все версии</a></p>
+<p align="center"><a href="https://github.com/antijacket/vyshka/releases/latest/download/Vyshka.exe"><b>⬇ Скачать Vyshka.exe</b></a> &nbsp;·&nbsp; <a href="#first-run">Первый запуск</a> &nbsp;·&nbsp; <a href="https://github.com/antijacket/vyshka/releases">Все версии</a></p>
 
 <p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
 
