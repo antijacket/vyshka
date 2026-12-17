@@ -42,7 +42,7 @@ Vyshka is a new app without a paid Microsoft certificate, so your browser and Wi
 1. Click **More info** (the link under the text).
 2. A line "Publisher: Unknown publisher" and a **Run anyway** button appear. Click it.
 
-You only need to do this once. After that Vyshka starts normally and offers to install itself (a Start menu shortcut and, if you like, one on the desktop and in autostart).
+You only need to do this once. Vyshka runs straight from the downloaded file; to install it (a Start menu shortcut, an entry in Apps for uninstalling, a desktop shortcut if you like), open **Settings → Install and updates → Install Vyshka**.
 
 **3. If your antivirus complains**
 
