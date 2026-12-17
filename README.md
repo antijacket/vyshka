@@ -20,7 +20,7 @@
 - **Discord.** Friends see your server, map and players online. Nothing to set up.
 - **Updates itself.** Every update is signed by the author, so a swapped file is never installed.
 
-The crosshair and panels are drawn on top of the screen, not inside the game, and Vyshka never reads the game's memory.
+The crosshair and panels are drawn on top of the screen, not inside the game. Vyshka never reads the game's memory and loads nothing into it: no injection, no macros.
 
 <table>
 <tr><td><img src="docs/crosshair.png" alt="Crosshair"></td><td><img src="docs/connection.png" alt="Connection"></td></tr>
