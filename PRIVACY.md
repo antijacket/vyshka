@@ -6,9 +6,9 @@
 
 ## What stays on your computer
 
-Settings, crosshairs, favourite servers, play time statistics, notes and backups are kept in `%APPDATA%\Vyshka`. The map windows keep their own browser data in `%LOCALAPPDATA%\Vyshka`. Nothing of this is uploaded anywhere. Delete the folders and it is gone.
+Settings, crosshairs, favourite servers, play time statistics, notes and backups are kept in `%APPDATA%\Vyshka`. The map keeps the pictures it draws of the game's models in `%APPDATA%\Vyshka\map`. Nothing of this is uploaded anywhere. Delete the folder and it is gone.
 
-Vyshka reads DayZ's own files (settings, logs, crash reports, Workshop mods) to show them to you. It never reads the game's memory and loads nothing into the game.
+Vyshka reads DayZ's own files (settings, logs, crash reports, Workshop mods, and the map, buildings and models for its map) to show them to you. It never reads the game's memory and loads nothing into the game.
 
 ## Where Vyshka connects, and why
 
@@ -21,7 +21,6 @@ Every request is a plain web or game query. Each one carries the usual technical
 | DayZ servers themselves | when you look at a server or play | ping, players and mods, the same query the game launcher sends |
 | `api.steampowered.com` | shortly after start and every 6 hours; on Files & mods | DayZ news; whether your Workshop mods have updates |
 | `1.1.1.1`, `8.8.8.8` | only while the Connection test runs | a ping to tell your connection's lag from the server's |
-| `izurvive.com`, `dayz.xam.nu` | only when you open the map | the map site, in an Edge window like a normal visit |
 | Discord on your PC | while DayZ runs, if Discord is open | your game status, through Discord's local connection |
 | Your Discord webhook | only if you add one | the messages you set up, to your own channel |
 
