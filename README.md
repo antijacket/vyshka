@@ -274,6 +274,11 @@ Vyshka is free and will stay free. It is made by one person in their spare time.
 
 ## Feedback
 
+> [!TIP]
+> **Your feedback is very welcome.** Vyshka is young, and the quickest way to make it better is to hear from the people who play with it. If something breaks, looks wrong on the map, doesn't match your game, or you just miss a feature, please tell me: every report is read, and most fixes land in the next update.
+>
+> And sorry in advance if something doesn't work as it should. I make Vyshka alone, purely out of enthusiasm, in my spare time, so I can't test every PC, server and mod. Your reports are what fill that gap. Thank you for your patience.
+
 Found a bug or have an idea? In Vyshka press **Settings → Install and updates → Report a bug**, or [open an issue](https://github.com/antijacket/vyshka/issues/new/choose). Questions and ideas are welcome in [Discussions](https://github.com/antijacket/vyshka/discussions), and step-by-step guides live in the [Wiki](https://github.com/antijacket/vyshka/wiki). English and Russian are both fine.
 
 ## Requirements and uninstalling
