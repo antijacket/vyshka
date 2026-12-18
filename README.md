@@ -41,7 +41,7 @@ Vyshka is a small Windows app you keep open next to DayZ. It does the things you
 Press a hotkey in DayZ and a full map opens on top of the game. The game is not minimized and keeps running; press the key again or Esc and you're back in it.
 
 - **Built from your own game.** The satellite image, the buildings and the loot come from the DayZ files on your PC, so the map matches your game version and works without internet. No browser, no ads, no account.
-- **Chernarus, Livonia and Sakhal.** Vyshka opens the map of the server you're playing on by itself.
+- **Chernarus, Livonia and Sakhal.** Vyshka opens the map of the server you're playing on by itself. Nasdara (Badlands) isn't there yet; it's coming in one of the next updates.
 - **Loot you can read.** Every building is marked by its loot: civilian, farms, industrial, military, hunting, police, fire stations, medical, and buildings in toxic zones. Bigger marks mean more loot.
 - **Events and vehicles.** Heli crash sites, convoys, police cars, other events, vehicle spawns, car wrecks and boats.
 - **Everything else you look for.** Wolves, bears, deer and boars, livestock, water (wells, pumps, springs), fuel pumps, toxic zones and the ones that come and go, spawn points, infected areas, planks, landmarks and fruit trees.
